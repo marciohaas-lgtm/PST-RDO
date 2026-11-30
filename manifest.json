@@ -1,0 +1,21 @@
+{
+  "name": "RDO Studio · Protection System Tools",
+  "short_name": "RDO Studio",
+  "description": "Relatório Diário de Obra (RDO), cronograma BL/RL, fotos e exportação em PDF e Excel – Voith Hydro · VHP.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "background_color": "#f5f6fb",
+  "theme_color": "#08104f",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
